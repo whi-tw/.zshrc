@@ -10,7 +10,7 @@ zinit wait lucid for \
 
 zinit for \
         light-mode \
-        atload'export ZSH_AUTOSUGGEST_STRATEGY=(atuin completion)' \
+        atload'export ZSH_AUTOSUGGEST_STRATEGY=(atuin)' \
     zsh-users/zsh-autosuggestions
 
 # zinit light marlonrichert/zsh-autocomplete ## This is always a mistake. stop it.
